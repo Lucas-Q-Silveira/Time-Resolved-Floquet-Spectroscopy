@@ -21,13 +21,13 @@ This code implements an **extended tunneling spectroscopy** protocol, instead of
 
 The animations below shows $n(k, V_g, t)$ as the probing pulses $g(t)$ sweep across the drive $A(t)$.
 
-### 1. Floquet replicas in a gapless chain (Fig. 3a): [`ED/`](ED/)
+### 1. Floquet replicas in a gapless chain: [`ED/`](ED/)
 
 Tight-binding chain ($\Delta = 0$) at three-quarter filling, driven by a Gaussian-envelope pulse $A(t) = A_0 e^{-t^2/2\delta^2}\sin(\Omega t)$ with $(A_0, \Omega, \delta) = (3, 2, 5)$.
 
 ![Floquet replicas](ED/floquet-band.gif)
 
-### 2. Inter-band excitations in the ionic chain (Fig. 3b): [`ED/`](ED/)
+### 2. Inter-band excitations in the ionic chain: [`ED/`](ED/)
 
 Ionic model at half filling,
 
@@ -37,13 +37,13 @@ with $\Delta = 2$ and $(A_0, \Omega, \delta) = (3, 2, 2)$.
 
 ![Gapped ionic chain](ED/gapped.gif)
 
-### 3. Dynamical localization (Fig. 4): [`ED/`](ED/)
+### 3. Dynamical localization: [`ED/`](ED/)
 
 Fully filled tight-binding chain under a hyperbolic ramp, $A(t) = \tfrac{A_0}{2}[1 + \tanh((t-t_0)/\delta)]\sin(\Omega t)$, with $(A_0, \Omega, \delta) = (2.40482\ldots, 2, 15)$. The amplitude is tuned to the first zero of $\mathcal{J}_0$.
 
 ![Dynamical localization](ED/dynamical-localization.gif)
 
-### 4. Driven Hubbard model (Figs. 5–6): [`Hubbard/`](Hubbard/)
+### 4. Driven Hubbard model: [`Hubbard/`](Hubbard/)
 
 $$H(t) = -J\sum_{j,\sigma}\left(e^{-iA(t)}c_{j\sigma}^\dagger c_{j+1\sigma} + \text{h.c.}\right) + U\sum_j\left(n_{j\uparrow}-\tfrac12\right)\left(n_{j\downarrow}-\tfrac12\right),$$
 
@@ -51,7 +51,7 @@ at half filling with $U/J = 10$, $A(t) = \Theta(t)A_0\sin(\Omega t)$, $A_0 = 1$,
 
 ![Driven Hubbard model](Hubbard/Hubbard.gif)
 
-### 5. In-gap band in the driven CDW insulator (Fig. 7): [`tV-chain/`](tV-chain/)
+### 5. In-gap band in the driven CDW insulator: [`tV-chain/`](tV-chain/)
 
 $$H = -J\sum_j\left(e^{-iA(t)}c_j^\dagger c_{j+1} + \text{h.c.}\right) + V\sum_j\left(n_j-\tfrac12\right)\left(n_{j+1}-\tfrac12\right),$$
 
