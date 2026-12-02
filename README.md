@@ -166,28 +166,6 @@ physics-tenpy      # DMRG / TDVP (Cluster/ scripts only)
 pillow             # writing GIF animations
 ```
 
-## Citation
-
-```bibtex
-@article{Silveira2026FloquetSpectroscopy,
-  title   = {Time and Momentum Resolved Tunneling Spectroscopy of Floquet dynamics},
-  author  = {Silveira, Lucas Q. and Feiguin, Adrian E.},
-  journal = {arXiv preprint arXiv:2608.26270},
-  year    = {2026},
-  eprint  = {2608.26270},
-  archivePrefix = {arXiv},
-  primaryClass  = {cond-mat.str-el}
-}
-
-@misc{Silveira2026FloquetZenodo,
-  title   = {Time and Momentum Resolved Tunneling Spectroscopy of Floquet dynamics},
-  author  = {Queiroz Silveira, Lucas and Feiguin, Adrian},
-  year    = {2026},
-  doi     = {10.5281/zenodo.24697623},
-  publisher = {Zenodo}
-}
-```
-
 ## Acknowledgments
 
 We thank K. Zawadzki, M. A. Sentef, A. Shilcusky, P. Weinberg, G. Delfino and E. Habjan for valuable discussions. Computational resources were provided by Northeastern University's Explorer Cluster at the Massachusetts Green High Performance Computing Center (MGHPCC). This work was supported by the U.S. Department of Energy, Office of Basic Energy Sciences, under Award Number DE-SC0022311.
