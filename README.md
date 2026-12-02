@@ -24,40 +24,6 @@ Two obstacles make this regime hard to reach numerically:
 
 This code implements an **extended tunneling spectroscopy** protocol instead. A non-interacting probe wire is weakly coupled to the sample, and the spectrum is read directly from the probe's momentum distribution. Each bias voltage is an independent simulation, so the energy scan is *inherently parallel*. The method scales to large systems and needs no knowledge of the instantaneous eigenbasis. The measured signal is an occupation, so it is **non-negative by construction**.
 
-## Floquet background
-
-For $H(t+T) = H(t)$, Floquet's theorem gives solutions $|\Psi_\alpha(t)\rangle = e^{-i\varepsilon_\alpha (t-t_0)}|\Phi_\alpha(t)\rangle$ with $|\Phi_\alpha(t+T)\rangle = |\Phi_\alpha(t)\rangle$. The quasi-energies $\varepsilon_\alpha$ are defined only up to multiples of $\Omega = 2\pi/T$, which produces **Floquet replicas** of the bands. For a tight-binding chain driven by a Peierls phase $A(t) = A_0\sin(\Omega t)$, the Jacobi–Anger identity gives the leading-order band
-
-$$\epsilon_{\text{eff}}(k) = -2J\mathcal{J}_0(A_0)\cos k,$$
-
-so the hopping is renormalized to $J_{\text{eff}} = J\mathcal{J}_0(A_0)$. The band collapses (**dynamical localization**) at the zeros of $\mathcal{J}_0$.
-
-## The protocol
-
-A one-dimensional sample $H_\mathcal{S}(t)$ is coupled to an auxiliary non-interacting probe chain held at bias voltage $V_g$:
-
-$$H_{\mathcal{P}} = V_g \sum_{i=1}^{L} d_i^\dagger d_i\qquad
-H_{\mathcal{T}}(t) = g(t) \sum_{i=1}^{L} \left( c_i^\dagger d_i + \text{h.c.} \right).$$
-
-The tunneling amplitude follows a **normalized Gaussian envelope** centred on the probing time $t_\text{p}$:
-
-$$g(t) = \frac{g_0}{\sqrt{2\pi\sigma^2}} e^{-(t - t_\text{p})^2/2\sigma^2}.$$
-
-The sample starts in a state of interest and the probe starts empty, $|\Psi(t_0)\rangle = |\psi(t_0)\rangle\otimes|0\rangle$. To first order in $H_\mathcal{T}$, the probe's momentum distribution is
-
-$$n(k,V_g,t_\text{p}) = \frac{1}{L}\sum_{i,j} e^{ik(i-j)}\langle d_i^\dagger(t) d_j(t)\rangle,$$
-
-$$\langle d_i^\dagger(t) d_j(t)\rangle = -i\int_{t_0}^{t} d\tau \int_{t_0}^{t} d\tau' g(\tau)g(\tau') e^{iV_g(\tau'-\tau)} G^<_{ij}(\tau,\tau'),$$
-
-which has the structure of the time-resolved photoemission signal. In practice, an **equal-time** correlator on the probe is measured at each time step. No two-time correlator is computed.
-
-Scanning $V_g$ maps out the energy axis, and shifting $t_\text{p}$ maps out the time axis.
-
-- For $\sigma\Omega \gg 1$, the protocol resolves the **quasi-energy (Floquet) spectrum**.
-- For $\sigma\Omega \ll 1$, it resolves the **instantaneous spectrum** of $H_\mathcal{S}(t_\text{p})$.
-
-This tradeoff is the *time–energy uncertainty principle*.
-
 ## Results and animations
 
 The animations below shows $n(k, V_g, t)$ as the probing pulses $g(t)$ sweep across the drive $A(t)$.
