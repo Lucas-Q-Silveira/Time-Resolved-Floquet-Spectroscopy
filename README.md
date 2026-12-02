@@ -40,7 +40,7 @@ Ionic model at half filling,
 
 $$H = -J\sum_j \left(e^{-iA(t)} c_j^\dagger c_{j+1} + \text{h.c.}\right) + \Delta\sum_j (-1)^j n_j,$$
 
-with $\Delta = 2$ and $(A_0, \Omega, \delta) = (3, 2, 2)$. The instantaneous bands are $\epsilon^\pm(k,t) = \pm\sqrt{\Delta^2 + [2J\cos(k - A(t))]^2}$.
+with $\Delta = 2$ and $(A_0, \Omega, \delta) = (3, 2, 2)$.
 
 ![Gapped ionic chain](ED/gapped.gif)
 
