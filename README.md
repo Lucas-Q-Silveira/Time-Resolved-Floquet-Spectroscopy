@@ -86,7 +86,6 @@ at half filling with $V/J = 5$, $A_0 = 1.5$, and $t_\text{p} = 7.5$.
 ├── Finite temperature/                  # Fig. 8: finite-T spectral function
 │   ├── ak.dat
 │   └── plotting.ipynb
-├── Time_and_Momentum_Resolved_Tunneling_Spectroscopy_of_Floquet_dynamics.pdf
 └── LICENSE.txt
 ```
 
