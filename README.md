@@ -6,7 +6,7 @@
 ![Physics](https://img.shields.io/badge/Physics-Floquet%20%2F%20Hubbard%20%2F%20CDW-purple)
 ![Status](https://img.shields.io/badge/Status-Research-lightgrey)
 
-This repository contains a numerical implementation of a **time- and momentum-resolved tunneling spectroscopy protocol**. The protocol measures the quasi-instantaneous energy spectrum of periodically driven quantum systems, including the transient regime while the drive is switched on, beyond the high-frequency limit, and without reconstructing the full two-time Green's function.
+This repository contains a numerical implementation of a **time- and momentum-resolved tunneling spectroscopy protocol**. The protocol measures the instantaneous energy spectrum of periodically driven quantum systems. 
 
 > **L. Q. Silveira and A. E. Feiguin**, *Time and Momentum Resolved Tunneling Spectroscopy of Floquet dynamics*, [arXiv:2608.26270](https://arxiv.org/abs/2608.26270) (2026).
 > Data and scripts: Zenodo, [10.5281/zenodo.24697623](https://doi.org/10.5281/zenodo.24697623).
@@ -15,14 +15,7 @@ This repository contains a numerical implementation of a **time- and momentum-re
 
 ## Overview
 
-Periodic driving can engineer effective Hamiltonians and stabilize states of matter that have no equilibrium counterpart. Most treatments rely on the high-frequency (Floquet–Magnus) expansion, which describes only the time-averaged dynamics. They say nothing about the **transient regime** during the onset of the drive, which is the regime that ultrafast experiments such as tr-ARPES access.
-
-Two obstacles make this regime hard to reach numerically:
-
-1. Resolving the spectrum in both time **and** momentum usually requires tracking the dynamics of all eigenstates. This is infeasible beyond small systems.
-2. Away from equilibrium, the imaginary part of the retarded Green's function is not guaranteed to be positive, so the usual density-of-states interpretation breaks down.
-
-This code implements an **extended tunneling spectroscopy** protocol instead. A non-interacting probe wire is weakly coupled to the sample, and the spectrum is read directly from the probe's momentum distribution. Each bias voltage is an independent simulation, so the energy scan is *inherently parallel*. The method scales to large systems and needs no knowledge of the instantaneous eigenbasis. The measured signal is an occupation, so it is **non-negative by construction**.
+This code implements an **extended tunneling spectroscopy** protocol, instead of the usual non-equilibrium Green's function techniques. A non-interacting probe wire is weakly coupled to the sample, and the spectrum is read directly from the probe's momentum distribution. Each bias voltage is an independent simulation, so the energy scan is performed in parallel. The method scales to large systems and needs no knowledge of the instantaneous eigenbasis. The measured signal is an occupation, so it is **non-negative by construction**.
 
 ## Results and animations
 
@@ -160,7 +153,7 @@ sbatch Cluster/submit-cdw.sh
 4. Overlay the order-parameter time series.
 5. Produce the multi-panel figures and the animations.
 
-Both notebooks expect the spectrum run directories (`results_L{L}_U{U}_V{V}_A{A}_w{w}_n{n}` or `results_L{L}_V{V}_A{A}_w{w}_n{n}`) and the order-parameter job folder next to the notebook. Rename or move the SLURM output accordingly, and set the job-folder name in the loading cell.
+In the current state these plotting notebooks use the dataset at Zenodo, [10.5281/zenodo.24697623](https://doi.org/10.5281/zenodo.24697623).
 
 ## Requirements
 
